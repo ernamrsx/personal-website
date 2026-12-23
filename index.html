@@ -9,9 +9,7 @@
     <meta name="description"
           content="Erna Mariska - Informatics Engineering Student and Aspiring Developer">
 
-    <link rel="stylesheet" href="build/assets/app-Q0Vs_3A0.css">
-    <script type="module" src="build/assets/app-Cahsm7UF.js "></script>
-</head>
+    <link rel="preload" as="style" href="https://ernamrsx.github.io/personal-website/build/assets/app-BqcQz2LV.css" /><link rel="modulepreload" as="script" href="https://ernamrsx.github.io/personal-website/build/assets/app-5hPkVL-_.js" /><link rel="stylesheet" href="https://ernamrsx.github.io/personal-website/build/assets/app-BqcQz2LV.css" /><script type="module" src="https://ernamrsx.github.io/personal-website/build/assets/app-5hPkVL-_.js"></script></head>
 
 <body>
 
@@ -19,10 +17,10 @@
     <header class="navbar">
         <div class="container navbar-container">
 
-           <a href="#home" class="logo">
-            <span class="logo-name">Mariska's</span>
-            <span class="logo-subtitle">Personal Website</span>
-        </a>
+            <a href="#home" class="logo">
+                <span class="logo-name">Mariska's</span>
+                <span class="logo-subtitle">Personal Website</span>
+            </a>
 
             <nav class="nav-menu">
                 <a href="#home" class="nav-link active">Home</a>
@@ -44,11 +42,14 @@
                     <span id="themeIcon">🌙</span>
                 </button>
 
-               <a href="http://127.0.0.1:8000/CV_ERNA-MARISKA_2026.pdf"
-                class="btn btn-primary nav-cv"
-                download>
+                
+                <button
+                    type="button"
+                    class="btn btn-primary nav-cv"
+                    id="openCvModal"
+                >
                     Download CV
-                </a>
+                </button>
             </div>
 
             <button class="mobile-menu-btn" id="mobileMenuBtn">
@@ -58,94 +59,91 @@
         </div>
     </header>
 
-    <main>
-        
-    <!-- <section id="home" class="hero-section">
+    
+    <div
+        class="cv-modal"
+        id="cvModal"
+        aria-hidden="true"
+    >
+        <div
+            class="cv-modal-overlay"
+            id="cvModalOverlay"
+        ></div>
 
-    <div class="hero-background"></div>
+        <div
+            class="cv-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="cvModalTitle"
+        >
+            <button
+                type="button"
+                class="cv-modal-close"
+                id="closeCvModal"
+                aria-label="Close modal"
+            >
+                &times;
+            </button>
 
-    <div class="container hero-container">
+            <span class="cv-modal-label">MY RESUME</span>
 
-        <div class="hero-content">
+            <h2 id="cvModalTitle">Choose Your CV</h2>
 
-            <span class="hero-badge">
-                Hello, I'm 👋
-            </span>
-
-            <h1>
-                Erna
-                <span>Mariska</span>
-            </h1>
-
-            <h2>
-                Informatics Engineering Student
-                <br>
-                & Aspiring <span>Developer</span>
-            </h2>
-
-            <p>
-                I enjoy turning ideas into real applications
-                and continuously learning new things every day.
+            <p class="cv-modal-description">
+                Select the CV that best matches the opportunity
+                you're interested in.
             </p>
 
-            <div class="hero-buttons">
+            <div class="cv-options">
 
-                <a href="#projects" class="btn btn-primary">
-                    View My Projects
-                    <span>→</span>
+                
+                <a
+                    href="https://ernamrsx.github.io/personal-website/CV_Erna_Mariska_Customer_Service.pdf"
+                    class="cv-option"
+                    download
+                >
+                    <div class="cv-option-icon">
+                        <span>01</span>
+                    </div>
+
+                    <div class="cv-option-info">
+                        <h3>Customer Service</h3>
+                        <p>CRM, Customer Relations & Operations</p>
+                    </div>
+
+                    <span class="cv-option-arrow">↗</span>
                 </a>
 
-                <a href="#contact" class="btn btn-outline">
-                    Contact Me
+                
+                <a
+                    href="https://ernamrsx.github.io/personal-website/CV_Erna_Mariska_Developer.pdf"
+                    class="cv-option"
+                    download
+                >
+                    <div class="cv-option-icon">
+                        <span>02</span>
+                    </div>
+
+                    <div class="cv-option-info">
+                        <h3>Developer</h3>
+                        <p>Programming, Projects & IT Skills</p>
+                    </div>
+
+                    <span class="cv-option-arrow">↗</span>
                 </a>
 
             </div>
 
-           <div class="social-links">
-            <a href="https://github.com/ernamrsx">GH</a>
-            <a href="https://www.linkedin.com/in/ernamrsk1003">in</a>
-            <a href="mailto:ernamariska.lk@gmail.com">@</a>
-            <a href="https://www.instagram.com/e.mariiska">IG</a>
-        </div>
-            </div>
+            <p class="cv-modal-footer">
+                Thank you for taking the time to explore my profile.
+            </p>
 
         </div>
-
-
-        <div class="hero-image-wrapper">
-
-            <div class="hero-circle"></div>
-
-            <div class="floating-card card-focused">
-                <strong>🎯 Focused</strong>
-                <small>Keep learning</small>
-            </div>
-
-            <div class="floating-card card-creative">
-                <strong>💡 Creative</strong>
-                <small>Love to build things</small>
-            </div>
-
-            <div class="floating-card card-code">
-                <strong>&lt;/&gt; Developer</strong>
-                <small>Writing clean code</small>
-            </div>
-
-            <div class="hero-avatar">
-            <img src="http://127.0.0.1:8000/images/profile.jpg" alt="Erna Mariska">
-            </div>
-
-        </div>
-
     </div>
 
-    <a href="#about" class="scroll-down">
-        ↓
-    </a>
-
-</section> -->
-
-<section id="home" class="hero-section">
+    <main>
+        
+    <section id="home" class="hero-section">
 
     <div class="hero-background"></div>
 
@@ -164,14 +162,12 @@
             </h1>
 
             <h2>
-                Informatics Engineering Student
-                <br>
-                & Aspiring <span>Developer</span>
+                Customer Service Specialist
+                | <span>Junior Developer</span>
             </h2>
 
             <p>
-                I enjoy turning ideas into real applications
-                and continuously learning new things every day.
+                Bridging Technology and Communication, Empowering Everyone.
             </p>
 
             <div class="hero-buttons">
@@ -238,7 +234,7 @@
             </div>
 
             <div class="hero-avatar">
-                <img src="images/profile.jpg"g alt="Erna Mariska">
+                <img src="https://ernamrsx.github.io/personal-website/images/profile.jpg" alt="Erna Mariska">
             </div>
 
         </div>
@@ -266,26 +262,30 @@
             <div class="section-line"></div>
         </div>
 
-
         <div class="about-grid">
 
             <!-- About Content -->
             <div class="about-content">
 
                 <p>
-                    I'm an Informatics Engineering student with a strong
-                    interest in software development and technology.
-                    I enjoy turning ideas into functional applications,
-                    exploring new technologies, and continuously
-                    improving my programming skills through hands-on projects.
+                    I'm an Informatics Engineering student with a
+                    background in communication and hands-on experience
+                    in Customer Relationship Management (CRM) and
+                    e-commerce operations. Working closely with customers
+                    has taught me to understand different needs,
+                    communicate effectively, and turn challenges into
+                    practical solutions.
                 </p>
 
                 <p>
-                    My current focus is on web and backend development,
-                    while continuously learning and building projects
-                    to strengthen my technical skills.
+                    Currently, I'm expanding my knowledge in software
+                    development and technology, particularly in web and
+                    backend development. I believe technology has the
+                    greatest impact when it is accessible and easy to
+                    understand. My goal is to bridge technology and
+                    communication, empowering more people to embrace
+                    and make the most of technology in everyday life.
                 </p>
-
 
                 <div class="about-info">
 
@@ -298,40 +298,36 @@
                         </div>
                     </div>
 
+                    <div class="info-card">
+                        <span class="info-icon">🤝</span>
+
+                        <div>
+                            <small>Experience</small>
+                            <strong>CRM & E-commerce Operations</strong>
+                        </div>
+                    </div>
 
                     <div class="info-card">
                         <span class="info-icon">💻</span>
 
                         <div>
                             <small>Focus</small>
-                            <strong>Web & Backend Development</strong>
+                            <strong>Software Development</strong>
                         </div>
                     </div>
 
-
                     <div class="info-card">
-                        <span class="info-icon">🌱</span>
+                        <span class="info-icon">🌉</span>
 
                         <div>
-                            <small>Mindset</small>
-                            <strong>Always Learning</strong>
-                        </div>
-                    </div>
-
-
-                    <div class="info-card">
-                        <span class="info-icon">📍</span>
-
-                        <div>
-                            <small>Based in</small>
-                            <strong>Tangerang</strong>
+                            <small>Vision</small>
+                            <strong>Bridging Technology & Communication</strong>
                         </div>
                     </div>
 
                 </div>
 
             </div>
-
 
             <!-- About Visual -->
             <div class="about-visual">
@@ -352,7 +348,7 @@
                             <p><span>&lt;</span>developer<span>&gt;</span></p>
                             <p>&nbsp;&nbsp;learning = true;</p>
                             <p>&nbsp;&nbsp;building = true;</p>
-                            <p>&nbsp;&nbsp;coffee = true;</p>
+                            <p>&nbsp;&nbsp;communicating = true;</p>
                             <p><span>&lt;/</span>developer<span>&gt;</span></p>
                         </div>
 
@@ -367,306 +363,309 @@
     </div>
 
 </section>
-    <section id="skills" class="skills-section">
 
+    <section id="vision-mission" class="vision-mission-section">
     <div class="container">
 
-        <div class="section-heading skills-heading">
+        <div class="section-heading">
+            <span class="section-label">MY PURPOSE</span>
+            <h2>Vision & <span>Mission</span></h2>
+            <div class="section-line"></div>
+            <p class="vm-subtitle">
+                Connecting people, communication, and technology
+                to create meaningful digital experiences.
+            </p>
+        </div>
 
-            <span class="section-label">
-                MY SKILLS
-            </span>
+        <!-- VISION CARD -->
+        <div class="vision-card">
+            <div class="vision-card-content">
+                <div class="vm-label">
+                    <span class="vm-number">01</span>
+                    <span>MY VISION</span>
+                </div>
+
+                <h3>
+                    Bridging the Gap Between
+                    <span>Technology & Communication.</span>
+                </h3>
+
+                <p>
+                    To bridge the gap between technology and communication,
+                    empowering people to understand, embrace, and make the
+                    most of technology in their everyday lives.
+                </p>
+
+                <p class="vision-translation">
+                    Menjembatani kesenjangan antara teknologi dan komunikasi,
+                    serta mendorong setiap orang untuk memahami, mengenal,
+                    dan memanfaatkan teknologi dalam kehidupan sehari-hari.
+                </p>
+            </div>
+
+            <div class="vision-decoration">
+                <div class="vision-orbit orbit-one"></div>
+                <div class="vision-orbit orbit-two"></div>
+                <div class="vision-orbit orbit-three"></div>
+                <div class="vision-center-icon">✦</div>
+                <span class="vision-deco-text">CONNECT · INSPIRE · EMPOWER</span>
+            </div>
+        </div>
+
+        <!-- MISSION -->
+        <div class="mission-heading">
+            <span class="section-label">WHAT I STAND FOR</span>
+            <h3>My <span>Missions</span></h3>
+            <p>
+                The principles that guide my journey in connecting
+                technology with people's everyday needs.
+            </p>
+        </div>
+
+        <div class="mission-grid">
+
+            <article class="mission-card">
+                <div class="mission-card-top">
+                    <span class="mission-number">01</span>
+                    <span class="mission-icon">⌘</span>
+                </div>
+                <h4>Making Technology Accessible</h4>
+                <p>
+                    Making technology easier to understand and use for people from all walks of life
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <div class="mission-card-top">
+                    <span class="mission-number">02</span>
+                    <span class="mission-icon">↗</span>
+                </div>
+                <h4>Connecting Through Communication</h4>
+                <p>
+                    Using communication skills to connect people's needs with technological solutions.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <div class="mission-card-top">
+                    <span class="mission-number">03</span>
+                    <span class="mission-icon">◎</span>
+                </div>
+                <h4>Promoting Digital Literacy</h4>
+                <p>
+                    Promoting digital awareness and literacy so people can use technology wisely and productively.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <div class="mission-card-top">
+                    <span class="mission-number">04</span>
+                    <span class="mission-icon">✧</span>
+                </div>
+                <h4>Creating Meaningful Solutions</h4>
+                <p>
+                    Developing digital solutions that are not only innovative but also meaningful and user-centered.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <div class="mission-card-top">
+                    <span class="mission-number">05</span>
+                    <span class="mission-icon">↻</span>
+                </div>
+                <h4>Continuous Learning & Innovation</h4>
+                <p>
+                    Continuously learning and growing alongside technological advancements to create a positive impact.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+    <section id="skills" class="skills-section">
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+        <div class="section-heading skills-heading">
+            <span class="section-label">MY SKILLS</span>
 
             <h2>
                 Technologies I <span>work with</span>
             </h2>
 
             <p>
-                A collection of technologies and tools I use
-                to build, develop, and improve my projects.
+                Technologies, platforms, and tools I use to build
+                digital solutions and support business operations.
             </p>
 
             <div class="section-line"></div>
+        </div>
+
+
+        <!-- TECHNOLOGY CATEGORIES -->
+        <div class="skills-grid">
+
+            <!-- PROGRAMMING -->
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">⌨</div>
+
+                    <div>
+                        <h3>Programming Languages</h3>
+                        <p>Languages for software development</p>
+                    </div>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Java</span>
+                    <span>PHP</span>
+                    <span>JavaScript</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+
+
+            <!-- BACKEND & DATABASE -->
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">⚙</div>
+
+                    <div>
+                        <h3>Backend & Database</h3>
+                        <p>Application logic and data management</p>
+                    </div>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Spring Boot</span>
+                    <span>Laravel</span>
+                    <span>REST API</span>
+                    <span>MySQL</span>
+                    <span>Microsoft SQL Server</span>
+                </div>
+            </div>
+
+
+            <!-- FRONTEND -->
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🌐</div>
+
+                    <div>
+                        <h3>Frontend Development</h3>
+                        <p>Building user interfaces and experiences</p>
+                    </div>
+                </div>
+
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Bootstrap</span>
+                    <span>React</span>
+                </div>
+            </div>
+
+
+            <!-- DEVELOPMENT TOOLS -->
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🛠</div>
+
+                    <div>
+                        <h3>Development Tools</h3>
+                        <p>Tools for coding and collaboration</p>
+                    </div>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Visual Studio Code</span>
+                    <span>Postman</span>
+                    <span>Figma</span>
+                </div>
+            </div>
+
+
+            <!-- CRM & E-COMMERCE -->
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">👥</div>
+
+                    <div>
+                        <h3>CRM & E-commerce Platforms</h3>
+                        <p>Customer relationship and marketplace operations</p>
+                    </div>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Mekari Qontak</span>
+                    <span>BigSeller</span>
+                    <span>Shopee Seller Centre</span>
+                    <span>TikTok Seller Center</span>
+                </div>
+            </div>
+
+
+            <!-- BUSINESS OPERATIONS -->
+            <div class="skill-category">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">📊</div>
+
+                    <div>
+                        <h3>Business & Operational Tools</h3>
+                        <p>Supporting administrative and daily operations</p>
+                    </div>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Microsoft Office</span>
+                    <span>Microsoft Excel</span>
+                    <span>Google Workspace</span>
+                    <span>Accurate Online</span>
+                    <span>Paper.id</span>
+                    <span>POS System</span>
+                    <span>Inventory Management</span>
+                </div>
+            </div>
 
         </div>
 
 
-        <div class="skills-grid">
+        <!-- SOFT SKILLS -->
+        <div class="professional-skills">
 
-            <!-- Programming -->
-            <div class="skill-category">
+            <div class="professional-skills-heading">
+                <span class="section-label">BEYOND TECHNOLOGY</span>
 
-                <div class="skill-category-header">
+                <h3>Professional <span>Skills</span></h3>
 
-                    <div class="skill-category-icon">
-                        💻
-                    </div>
-
-                    <div>
-                        <h3>Programming</h3>
-                        <p>Languages I work with</p>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-list">
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>Java</span>
-                            <span>80%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>PHP</span>
-                            <span>75%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>JavaScript</span>
-                            <span>70%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 70%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>SQL</span>
-                            <span>80%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-
-                    </div>
-
-                </div>
-
+                <p>
+                    Combining technical knowledge with communication,
+                    customer service, and problem-solving abilities.
+                </p>
             </div>
 
-
-            <!-- Backend -->
-            <div class="skill-category">
-
-                <div class="skill-category-header">
-
-                    <div class="skill-category-icon">
-                        ⚙️
-                    </div>
-
-                    <div>
-                        <h3>Backend</h3>
-                        <p>Building application logic</p>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-list">
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>Spring Boot</span>
-                            <span>75%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>Laravel</span>
-                            <span>70%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 70%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>REST API</span>
-                            <span>75%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>MySQL</span>
-                            <span>80%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Frontend -->
-            <div class="skill-category">
-
-                <div class="skill-category-header">
-
-                    <div class="skill-category-icon">
-                        🌐
-                    </div>
-
-                    <div>
-                        <h3>Frontend</h3>
-                        <p>Creating user interfaces</p>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-list">
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>HTML</span>
-                            <span>90%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 90%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>CSS</span>
-                            <span>85%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>Bootstrap</span>
-                            <span>80%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-item">
-
-                        <div class="skill-info">
-                            <span>React</span>
-                            <span>65%</span>
-                        </div>
-
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 65%"></div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Tools -->
-            <div class="skill-category">
-
-                <div class="skill-category-header">
-
-                    <div class="skill-category-icon">
-                        🛠️
-                    </div>
-
-                    <div>
-                        <h3>Tools</h3>
-                        <p>Tools I use daily</p>
-                    </div>
-
-                </div>
-
-
-                <div class="skill-tags">
-
-                    <span>Git</span>
-                    <span>GitHub</span>
-                    <span>VS Code</span>
-                    <span>Postman</span>
-                    <span>MySQL</span>
-                    <span>Figma</span>
-                    <span>Laravel</span>
-                    <span>Spring Boot</span>
-
-                </div>
-
+            <div class="professional-skill-tags">
+                <span>Communication</span>
+                <span>Customer Service</span>
+                <span>Problem Solving</span>
+                <span>Negotiation</span>
+                <span>Teamwork</span>
+                <span>Adaptability</span>
+                <span>Time Management</span>
+                <span>Customer Relationship Management</span>
+                <span>Customer Engagement</span>
+                <span>Relationship Building</span>
+                <span>Complaint Handling</span>
             </div>
 
         </div>
 
     </div>
-
 </section>
+
     <section id="projects" class="projects-section">
 
     <div class="container">
@@ -699,9 +698,8 @@
 
                 <div class="project-image project-joee">
 
-                    <img src="images/rentalmobil.png"
+                    <img src="https://ernamrsx.github.io/personal-website/images/rentalmobil.png"
                         alt="Sistem Rental Mobil">
-                        
 
                     <div class="project-overlay">
                         <span>Laravel</span>
@@ -833,7 +831,7 @@
 
                 <div class="project-image project-dw">
 
-                    <img src="images/lunarcaster.png"
+                    <img src="https://ernamrsx.github.io/personal-website/images/lunarcaster.png"
                         alt="Lunarcaster Smart Cafe">
 
                     <div class="project-overlay">
@@ -941,31 +939,41 @@
 
         <div class="timeline">
 
-            <!-- Experience 1 -->
+            <!-- Experience 1: Panna Hospitality Group -->
             <div class="timeline-item">
 
                 <div class="timeline-dot"></div>
 
+                <!-- Logo di luar card -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/panna.png"
+                        alt="Panna Hospitality Group"
+                    >
+                </div>
+
                 <div class="timeline-content">
 
                     <span class="timeline-date">
-                        2021 — Present
+                        2026
                     </span>
 
-                    <h3>Retail & Customer Service</h3>
+                    <h3>Customer Relationship Management</h3>
 
-                    <h4>Customer Service / Retail</h4>
+                    <h4>Panna Hospitality Group</h4>
 
                     <p>
-                        Developed customer service, communication,
-                        sales, and problem-solving skills while
-                        handling daily retail operations.
+                        Managing customer relationships, handling
+                        reservations, coordinating customer requests
+                        and special arrangements with outlet teams,
+                        and managing invoices.
                     </p>
 
                     <div class="timeline-tags">
-                        <span>Customer Service</span>
-                        <span>Sales</span>
-                        <span>Stock Management</span>
+                        <span>CRM</span>
+                        <span>Mekari Qontak</span>
+                        <span>Paper.id</span>
+                        <span>Customer Relations</span>
                     </div>
 
                 </div>
@@ -973,26 +981,201 @@
             </div>
 
 
-            <!-- Experience 2 -->
+            <!-- Experience 2: Velara Aksesori Indonesia -->
             <div class="timeline-item">
 
                 <div class="timeline-dot"></div>
 
+                <!-- Logo di luar card -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/velara.png"
+                        alt="Velara Aksesori Indonesia"
+                    >
+                </div>
+
                 <div class="timeline-content">
 
                     <span class="timeline-date">
-                        2024 — Present
+                        JUN 2026 — DEC 2026
+                    </span>
+
+                    <h3>Customer Service</h3>
+
+                    <h4>PT Velara Aksesori Indonesia</h4>
+
+                    <p>
+                        Handling customer inquiries and complaints
+                        across marketplaces, processing orders,
+                        monitoring product availability, and
+                        coordinating with warehouse teams.
+                    </p>
+
+                    <div class="timeline-tags">
+                        <span>Customer Service</span>
+                        <span>Shopee</span>
+                        <span>BigSeller</span>
+                        <span>Order Management</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Experience 3: Primafood International -->
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <!-- Logo di luar card -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/primafood.png"
+                        alt="Primafood International"
+                    >
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        NOV 2022 — MAR 2026
+                    </span>
+
+                    <h3>Sales Assistant</h3>
+
+                    <h4>PT Primafood International</h4>
+
+                    <p>
+                        Managing store administration, conducting
+                        stock opname, monitoring inventory,
+                        assisting customers, handling complaints,
+                        and supporting sales activities.
+                    </p>
+
+                    <div class="timeline-tags">
+                        <span>Retail Operations</span>
+                        <span>Stock Management</span>
+                        <span>Sales</span>
+                        <span>Customer Service</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Experience 4: Teguk Indonesia -->
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <!-- Logo di luar card -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/teguk.png"
+                        alt="Teguk Indonesia"
+                    >
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        JUL 2022 — OCT 2022
+                    </span>
+
+                    <h3>F&B Operational Store</h3>
+
+                    <h4>Teguk Indonesia</h4>
+
+                    <p>
+                        Handling cashier operations, monitoring
+                        product stock, recording daily sales,
+                        and maintaining store operational
+                        procedures.
+                    </p>
+
+                    <div class="timeline-tags">
+                        <span>Cashier Operations</span>
+                        <span>Inventory</span>
+                        <span>Sales Reporting</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Experience 5: Chloe and Paris Fashion -->
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <!-- Logo di luar card -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/chloe-paris.png"
+                        alt="Chloe and Paris Fashion"
+                    >
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        OCT 2021 — JUL 2022
+                    </span>
+
+                    <h3>Admin Marketing</h3>
+
+                    <h4>Chloe and Paris Fashion</h4>
+
+                    <p>
+                        Supporting marketing administration,
+                        following up with customers, managing
+                        sales transactions, and implementing
+                        cross-selling strategies.
+                    </p>
+
+                    <div class="timeline-tags">
+                        <span>Marketing</span>
+                        <span>Administration</span>
+                        <span>Customer Engagement</span>
+                        <span>Cross-selling</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Education -->
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <!-- University Logo -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/esa-unggul.png"
+                        alt="Universitas Esa Unggul"
+                    >
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2024 — PRESENT
                     </span>
 
                     <h3>Informatics Engineering Student</h3>
 
-                    <h4>University</h4>
+                    <h4>Universitas Esa Unggul</h4>
 
                     <p>
                         Studying Informatics Engineering while
-                        developing programming and software
-                        development skills through academic
-                        projects and hands-on practice.
+                        developing programming, database,
+                        and software development skills through
+                        academic projects and hands-on practice.
                     </p>
 
                     <div class="timeline-tags">
@@ -1006,25 +1189,34 @@
             </div>
 
 
-            <!-- Experience 3 -->
+            <!-- Development Journey -->
             <div class="timeline-item">
 
                 <div class="timeline-dot"></div>
 
+                <!-- Development Icon -->
+                <div class="timeline-company-logo">
+                    <img
+                        src="https://ernamrsx.github.io/personal-website/images/companies/development.png"
+                        alt="Software Development"
+                    >
+                </div>
+
                 <div class="timeline-content">
 
                     <span class="timeline-date">
-                        2026
+                        2023
                     </span>
 
                     <h3>Backend Development Journey</h3>
 
-                    <h4>Learning & Projects</h4>
+                    <h4>Learning & Personal Projects</h4>
 
                     <p>
                         Exploring backend and web development
-                        through projects using Java, Spring Boot,
-                        Laravel, REST API, and database technologies.
+                        through hands-on projects using Java,
+                        Spring Boot, Laravel, REST APIs,
+                        and database technologies.
                     </p>
 
                     <div class="timeline-tags">
@@ -1043,6 +1235,7 @@
     </div>
 
 </section>
+
     <section id="education" class="education-section">
 
     <div class="container">
@@ -1166,11 +1359,40 @@
 
 
             
+<div class="certificate-card">
+
+    <div class="certificate-image certificate-english">
+
+        <img src="https://ernamrsx.github.io/personal-website/images/efset-english.png"
+            alt="EF SET English Certificate">
+
+    </div>
+
+    <div class="certificate-content">
+
+                <span class="certificate-year">
+                    English Proficiency · 1 December 2026
+                </span>
+
+                <h4>
+                    EF SET English Certificate
+                </h4>
+
+                <p>
+                    EF SET · Score 64/100 · CEFR Level C1 Advanced
+                </p>
+
+            </div>
+
+        </div>
+
+
+            
             <div class="certificate-card">
 
                 <div class="certificate-image certificate-java">
 
-                    <img src="images/springboot.png"
+                    <img src="https://ernamrsx.github.io/personal-website/images/springboot.png"
                         alt="Java Spring Boot Training">
 
                 </div>
@@ -1199,7 +1421,7 @@
 
                  <div class="certificate-image certificate-workshop">
 
-                    <img src="images/cybersecurity.jpeg"
+                    <img src="https://ernamrsx.github.io/personal-website/images/cybersecurity.jpeg"
                         alt="CyberSecurity Workshop">
 
                 </div>
@@ -1229,7 +1451,7 @@
 
                 <div class="certificate-image certificate-seminar">
 
-                    <img src="images/devops.jpeg"
+                    <img src="https://ernamrsx.github.io/personal-website/images/devops.jpeg"
                         alt="DevOps Software Development">
 
                 </div>
@@ -1258,7 +1480,7 @@
 
                 <div class="certificate-image certificate-seminar">
 
-                    <img src="images/itexpo.jpeg"
+                    <img src="https://ernamrsx.github.io/personal-website/images/itexpo.jpeg"
                         alt="IT Expo 2018">
 
                 </div>
@@ -1287,7 +1509,7 @@
 
                  <div class="certificate-image certificate-osn">
 
-                    <img src="images/osn2019.jpeg"
+                    <img src="https://ernamrsx.github.io/personal-website/images/osn2019.jpeg"
                         alt="OSN 2019">
 
                 </div>
@@ -1316,7 +1538,7 @@
 
                 <div class="certificate-image certificate-osn">
 
-                    <img src="images/osn2020.jpeg"
+                    <img src="https://ernamrsx.github.io/personal-website/images/osn2020.jpeg"
                         alt="OSN 2020">
 
                 </div>
@@ -1508,16 +1730,71 @@
 
                 </a>
 
-
-    
-
             </div>
 
         </div>
 
     </div>
 
-</section> 
+</section>
+
+
+
+
+<footer class="site-footer">
+
+    
+    <div class="footer-portrait">
+        <img
+            src="https://ernamrsx.github.io/personal-website/images/profile.png"
+            alt=""
+        >
+    </div>
+
+    <div class="container">
+
+        
+        <div class="footer-motto">
+
+            <span class="footer-motto-label">
+                A PERSONAL MOTTO
+            </span>
+
+            <p>
+                I believe technology should not be difficult to understand
+                or limited to a few. Through communication and innovation,
+                I want to make technology more accessible and meaningful
+                for everyone.
+            </p>
+
+            <span class="footer-motto-signature">
+                Bridging Technology & Communication
+            </span>
+
+        </div>
+
+        
+        <div class="footer-bottom">
+
+            <div class="footer-brand">
+
+                <strong>Erna Mariska</strong>
+
+                <span>
+                    Customer Service Specialist | Aspiring Software Engineer
+                </span>
+
+            </div>
+
+            <div class="footer-copyright">
+                © 2026 Erna Mariska. All rights reserved.
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
     </main>
 
 </body>
